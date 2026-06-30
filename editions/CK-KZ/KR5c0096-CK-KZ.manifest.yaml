@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0096/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0096/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 道德真經集註釋文
+  date: '2015-08-29 00:23:15.418630'
+  source:
+    repository: kanripo
+    path: KR5c0096
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0096_000-CK-KZ.yaml, hash: 'sha256:9fc086b71e48bc5381857b6f0c7e2bacc13e6d6c3711dd6e6a3aaafd6363b630'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0096_000-CK-KZ.markers.yaml, hash: 'sha256:ae5ac944803dc85f25a0978cc9d0ebe37a946f829c314d55eae36fa3326c2dae'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ_01p064b
+    span:
+    - body
+    - 0
+    - 9033
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:efa94ee80e7240763744c34c78aa1748e51b95ba24cc97bc5cc762fac7356e9d

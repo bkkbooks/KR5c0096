@@ -1,0 +1,839 @@
+canonical_identifier: bkk:krp/KR5c0096/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5c0096/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 道德真經集註釋文
+  date: '2015-08-29 00:23:15.418630'
+  source:
+    repository: kanripo
+    path: KR5c0096
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0096_000-CK-KZ-jye.yaml, hash: 'sha256:431c605f4954f8bc06bf53d7013fe19a32b4e0431694d41871c3d845c985b934'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0096_000-CK-KZ-jye.markers.yaml, hash: 'sha256:a7a5ca1d31bca5cb0af980d18c67ce64f17793cca7632fda39205aa8358ffc1e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h1
+    span:
+    - body
+    - 0
+    - 21
+  label: 道可道章第一(河上本作體道)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h2
+    span:
+    - body
+    - 21
+    - 91
+  label: 天下皆知章第二(河上本作養身五注本作天下皆知¶美章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h3
+    span:
+    - body
+    - 91
+    - 142
+  label: 不尙賢章第三(河上本作安民)¶<md:KR5c0096_HFL_000-001b>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h4
+    span:
+    - body
+    - 142
+    - 247
+  label: 道沖章第四(河上本作無源)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h5
+    span:
+    - body
+    - 247
+    - 329
+  label: 天地章第五(河上本作虛用蘇曹黃程並作天地不仁章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h6
+    span:
+    - body
+    - 329
+    - 389
+  label: 谷神章第六(河上本作成象蘇五注曹淸源黃本並作谷神¶不死章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h7
+    span:
+    - body
+    - 389
+    - 427
+  label: 天長地久章第七(河上本作韜光)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h8
+    span:
+    - body
+    - 427
+    - 515
+  label: 上善若水章第八(河上本作易性)¶<md:KR5c0096_HFL_000-002b>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h9
+    span:
+    - body
+    - 515
+    - 629
+  label: 持而盈之章第九(河上本作運夷)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h10
+    span:
+    - body
+    - 629
+    - 649
+  label: 載營魄章第十(河上本作能爲)¶<md:KR5c0096_HFL_000-003a>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h11
+    span:
+    - body
+    - 649
+    - 703
+  label: 三十輻章第十一(河上本作無用)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h12
+    span:
+    - body
+    - 703
+    - 753
+  label: 五色章第十二(河上本作檢欲)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h13
+    span:
+    - body
+    - 753
+    - 892
+  label: 寵辱章第十三(河上本作厭恥)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h14
+    span:
+    - body
+    - 892
+    - 1115
+  label: 視之不見章第十四(河上本作賛玄)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h15
+    span:
+    - body
+    - 1115
+    - 1292
+  label: 古之善爲士章第十五(河上本作顯德)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h16
+    span:
+    - body
+    - 1292
+    - 1369
+  label: 致虛極章第十六(河上本作歸根)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h17
+    span:
+    - body
+    - 1369
+    - 1497
+  label: 太上章第十七(河上本作淳風)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h18
+    span:
+    - body
+    - 1497
+    - 1497
+  label: 大道廢章第十八(河上本作俗薄)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h19
+    span:
+    - body
+    - 1497
+    - 1538
+  label: 絕聖棄智章第十九(河上本作還淳)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h20
+    span:
+    - body
+    - 1538
+    - 1956
+  label: 絕學無憂章第二十(河上本作異俗)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h21
+    span:
+    - body
+    - 1956
+    - 2096
+  label: 孔德之容章第二十一(河上本作虛心)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h22
+    span:
+    - body
+    - 2096
+    - 2189
+  label: 曲則全章第二十二(河上本作益謙)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h23
+    span:
+    - body
+    - 2189
+    - 2257
+  label: 希言自然章第二十三(河上本作虛無)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h24
+    span:
+    - body
+    - 2257
+    - 2367
+  label: 跂者不立章第二十四(河上本作苦恩)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h25
+    span:
+    - body
+    - 2367
+    - 2495
+  label: 有物混成章第二十五(河上本作象元)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h26
+    span:
+    - body
+    - 2495
+    - 2566
+  label: 重爲輕根章第二十六(河上本作重德)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h27
+    span:
+    - body
+    - 2566
+    - 2678
+  label: 善行章第二十七(河上本作巧用蘇本作善行無轍迹)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h28
+    span:
+    - body
+    - 2678
+    - 2728
+  label: 知其雄章第二十八(河上本作反樸)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h29
+    span:
+    - body
+    - 2728
+    - 2838
+  label: 將欲章第二十九(河上本作無爲蘇淸源黃本並作將¶欲取天下章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h30
+    span:
+    - body
+    - 2838
+    - 2938
+  label: 以道佐人主章第三十(河上本作儉武)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h31
+    span:
+    - body
+    - 2938
+    - 3247
+  label: 夫佳兵章第三十一(河上本作偃武)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h32
+    span:
+    - body
+    - 3247
+    - 3346
+  label: 道常無名章第三十二(河上本作聖德)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h33
+    span:
+    - body
+    - 3346
+    - 3371
+  label: 知人者智章第三十三(河上本作辯德)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h34
+    span:
+    - body
+    - 3371
+    - 3540
+  label: 大道汎兮章第三十四(河上本作任成)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h35
+    span:
+    - body
+    - 3540
+    - 3579
+  label: 執大象章第三十五(河上本作仁德)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h36
+    span:
+    - body
+    - 3579
+    - 3635
+  label: 將欲歙之章第三十六(河上本作微明)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h37
+    span:
+    - body
+    - 3635
+    - 3694
+  label: 道常無爲章第三十七(河上本作爲政)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h38
+    span:
+    - body
+    - 3694
+    - 3772
+  label: 上德不德章第三十八(河上本作論德)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h39
+    span:
+    - body
+    - 3772
+    - 3998
+  label: 昔之得一章第三十九(河上本作法本)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h40
+    span:
+    - body
+    - 3998
+    - 3998
+  label: 反者道之動章第四十(河上本作去用)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h41
+    span:
+    - body
+    - 3998
+    - 4076
+  label: 上士聞道章第四十一(河上本作同異)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h42
+    span:
+    - body
+    - 4076
+    - 4142
+  label: 道生一章第四十二(河上本作道化)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h43
+    span:
+    - body
+    - 4142
+    - 4229
+  label: 天下之至柔章第四十三(河上本作徧用)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h44
+    span:
+    - body
+    - 4229
+    - 4242
+  label: 名與身章第四十四(河上本作立戒)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h45
+    span:
+    - body
+    - 4242
+    - 4262
+  label: 大成若缺章第四十五(河上本作洪德)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h46
+    span:
+    - body
+    - 4262
+    - 4319
+  label: 天下有道章第四十六(河上本作儉欲)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h47
+    span:
+    - body
+    - 4319
+    - 4326
+  label: 不出戸章第四十七(河上本作鑒遠)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h48
+    span:
+    - body
+    - 4326
+    - 4411
+  label: 爲學日益章第四十八(河上本作忘知)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h49
+    span:
+    - body
+    - 4411
+    - 4581
+  label: 聖人無常心章第四十九(河上本作任德)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h50
+    span:
+    - body
+    - 4581
+    - 4660
+  label: 出生入死章第五十(河上本作貴生)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h51
+    span:
+    - body
+    - 4660
+    - 4700
+  label: 道生之章第五十一(河上本作養德)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h52
+    span:
+    - body
+    - 4700
+    - 4768
+  label: 天下有始章第五十二(河上本作歸元)¶<md:KR5c0096_HFL_000-013b>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h53
+    span:
+    - body
+    - 4768
+    - 4869
+  label: 使我介然章第五十三(河上本作益證淸源本作¶使我介然有知章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h54
+    span:
+    - body
+    - 4869
+    - 4903
+  label: 善建不拔章第五十四(河上本作修觀淸源本作¶<md:KR5c0096_HFL_000-014a>¶善建者不拔章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h55
+    span:
+    - body
+    - 4903
+    - 5102
+  label: 含德之厚章第五十五(河上本作玄符)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h56
+    span:
+    - body
+    - 5102
+    - 5141
+  label: 知者不言章第五十六(河上本作玄德)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h57
+    span:
+    - body
+    - 5141
+    - 5240
+  label: 以正治國章第五十七(河上本作淳風)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h58
+    span:
+    - body
+    - 5240
+    - 5335
+  label: 其政悶悶章第五十八(河上本作順化)¶<md:KR5c0096_HFL_000-015a>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h59
+    span:
+    - body
+    - 5335
+    - 5421
+  label: 治人事天章第五十九(河上本作守道)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h60
+    span:
+    - body
+    - 5421
+    - 5491
+  label: 治大國章第六十(河上本作居位)¶<md:KR5c0096_HFL_000-015b>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h61
+    span:
+    - body
+    - 5491
+    - 5625
+  label: 大國者下流章第六十一(河上本作謙德)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h62
+    span:
+    - body
+    - 5625
+    - 5781
+  label: 道者萬物之奥章第六十二(河上本作爲道)¶<md:KR5c0096_HFL_000-016a>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h63
+    span:
+    - body
+    - 5781
+    - 5843
+  label: 爲無爲章第六十三(河上本作恩始)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h64
+    span:
+    - body
+    - 5843
+    - 5966
+  label: 其安易持章第六十四(河上本作守微)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h65
+    span:
+    - body
+    - 5966
+    - 6028
+  label: 古之善爲道章第六十五(河上本作淳德淸源¶黃本並作古之善爲道者章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h66
+    span:
+    - body
+    - 6028
+    - 6088
+  label: 江海爲百谷王章第六十六(河上本作後已)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h67
+    span:
+    - body
+    - 6088
+    - 6174
+  label: 天下皆謂章第六十七(河上本作三寶淸源本作¶天下皆謂我道大章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h68
+    span:
+    - body
+    - 6174
+    - 6174
+  label: 善爲士章第六十八(河上本作配天淸源作善爲士¶者不武章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h69
+    span:
+    - body
+    - 6174
+    - 6287
+  label: 用兵有言章第六十九(河上本作玄用)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h70
+    span:
+    - body
+    - 6287
+    - 6401
+  label: 吾言甚易知章第七十(河上本作知難)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h71
+    span:
+    - body
+    - 6401
+    - 6490
+  label: 知不知章第七十一(河上本作知病曹本作知不知¶上章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h72
+    span:
+    - body
+    - 6490
+    - 6568
+  label: 民不畏威章第七十二(河上本作愛已)¶<md:KR5c0096_HFL_000-018b>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h73
+    span:
+    - body
+    - 6568
+    - 6650
+  label: 勇於敢則殺章第七十三(河上本作任爲蘇五¶注黃本並作勇於敢章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h74
+    span:
+    - body
+    - 6650
+    - 6806
+  label: 民常不畏章第七十四(河上本作制惑蘇本作民¶不畏死章淸源黃程本並作民常不畏死)¶<md:KR5c0096_HFL_000-019a>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h75
+    span:
+    - body
+    - 6806
+    - 6982
+  label: 民之饑章第七十五(河上本作貪損)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h76
+    span:
+    - body
+    - 6982
+    - 7111
+  label: 人之生章第七十六(河上本作戒强蘇曹黃本並作¶民之生章淸源本作人之生死也柔弱章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h77
+    span:
+    - body
+    - 7111
+    - 7207
+  label: 天之道章第七十七(河上本作天道)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h78
+    span:
+    - body
+    - 7207
+    - 7417
+  label: 天下柔弱章第七十八(河上本作任淸源本作天¶下莫柔弱於水章)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h79
+    span:
+    - body
+    - 7417
+    - 7469
+  label: 和大怨章第七十九(河上本作任契)
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h80
+    span:
+    - body
+    - 7469
+    - 7656
+  label: 小國寡民章第八十(河上本作獨立)¶<md:KR5c0096_HFL_000-021a>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5c0096_CK-KZ-jye_000-h81
+    span:
+    - body
+    - 7656
+    - 7687
+  label: 信言不美章第八十一(河上本作顯質)
+  type: section
+  level: 2
+hash: sha256:3a3e15971dc03707c6cfc4d51c6f322927da6fd845fff9e707fa2df0ca326732

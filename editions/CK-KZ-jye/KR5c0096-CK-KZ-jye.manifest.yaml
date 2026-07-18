@@ -24,7 +24,7 @@ assets:
   parts:
   - {seq: 0, filename: KR5c0096_000-CK-KZ-jye.yaml, hash: 'sha256:431c605f4954f8bc06bf53d7013fe19a32b4e0431694d41871c3d845c985b934'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5c0096_000-CK-KZ-jye.markers.yaml, hash: 'sha256:a7a5ca1d31bca5cb0af980d18c67ce64f17793cca7632fda39205aa8358ffc1e'}
+  - {seq: 0, role: markers, filename: assets/KR5c0096_000-CK-KZ-jye.markers.yaml, hash: 'sha256:ffd93235cd0732b80fc55f3d4a9fcefdcfff4407e5a2d834f068fbdfe82ffb4f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -836,4 +836,4 @@ table_of_contents:
   label: 信言不美章第八十一(河上本作顯質)
   type: section
   level: 2
-hash: sha256:3a3e15971dc03707c6cfc4d51c6f322927da6fd845fff9e707fa2df0ca326732
+hash: sha256:73d732c00a5dd096be8cd345325f68131a1cb96d5adc239570aafa7dc6a2d7f1
